@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Baba Restaurant & Cafe - نموذج تجريبي للمطاعم والكافيهات">
-  <title>Baba Restaurant & Cafe | Demo</title>
+  <meta name="description" content="Baba Restaurant & Cafe - اهلا بك في بابا">
+  <title>Baba Restaurant & Cafe</title>
   <link rel="stylesheet" href="Css/Master.css">
   <script src="script.js" defer></script>
 </head>
@@ -20,6 +20,7 @@
     <nav class="nav-links" id="navLinks">
       <a href="#home">الرئيسية</a>
       <a href="#menu">المنيو</a>
+      <a href="#cart">السلة</a>
       <a href="#about">عنّا</a>
       <a href="#contact">التواصل</a>
     </nav>
@@ -37,7 +38,7 @@
           وأجواء مناسبة لقضاء وقت جميل.
         </p>
         <a class="primary-btn" href="#menu">اكتشف قائمتنا <span>←</span></a>
-        <p class="demo-note">نموذج تصميم تجريبي غير رسمي</p>
+        <p class="demo-note">اهلا بك في بابا</p>
       </div>
 
       <div class="hero-image">
@@ -62,7 +63,7 @@
       <div class="section-heading">
         <p class="eyebrow">TASTE THE DIFFERENCE</p>
         <h2>اختار <span>المفضل عندك</span></h2>
-        <p>أمثلة توضيحية لأقسام المنيو — الأسعار والأصناف تحتاج تأكيد المطعم.</p>
+        <p> أصناف طازجة ومشروبات مميزة , اطلب واحنا نجهزها لك </p>
       </div>
 
       <div class="menu-grid">
@@ -72,7 +73,8 @@
             <span class="category">FOOD</span>
             <h3>برجر</h3>
             <p>أفكار لوجبات البرجر المميزة.</p>
-            <span class="price">السعر يُحدد لاحقًا</span>
+            <span class="price">85 ج</span>
+            <button class="add-btn" data-name="برجر كلاسيك" data-price="85">أضف للسلة +</button>
           </div>
         </article>
 
@@ -82,7 +84,8 @@
             <span class="category">FOOD</span>
             <h3>بيتزا</h3>
             <p>قسم مخصص لأصناف البيتزا.</p>
-            <span class="price">السعر يُحدد لاحقًا</span>
+            <span class="price">100 ج</span>
+            <button class="add-btn" data-name="بيتزا" data-price="100">أضف للسلة +</button>
           </div>
         </article>
 
@@ -92,7 +95,8 @@
             <span class="category">DRINKS</span>
             <h3>مشروبات باردة</h3>
             <p>قسم للميلك شيك والمشروبات المنعشة.</p>
-            <span class="price">السعر يُحدد لاحقًا</span>
+            <span class="price">90 ج</span>
+            <button class="add-btn" data-name="ميلك شيك والمشروبات المنعشة" data-price="90">أضف للسلة +</button>
           </div>
         </article>
 
@@ -102,7 +106,8 @@
             <span class="category">COFFEE</span>
             <h3>قهوة ومشروبات ساخنة</h3>
             <p>قسم لعشاق القهوة والمشروبات الساخنة.</p>
-            <span class="price">السعر يُحدد لاحقًا</span>
+            <span class="price">50 ج</span>
+            <button class="add-btn" data-name="قهوة" data-price="50">أضف للسلة +</button>
           </div>
         </article>
       </div>
@@ -116,29 +121,39 @@
         <p class="eyebrow">OUR STORY</p>
         <h2>المكان مش أكل وبس،<br><span>دي تجربة كاملة</span></h2>
         <p>
-          مساحة للتعريف بالمطعم وأجوائه والخدمات التي يقدمها.
-          يمكن تخصيص هذا القسم بعد تأكيد المعلومات من صاحب النشاط.
+        في بابا بنقدم أكل لذيذ ومشروبات مميزة في جو مريح , علشان تقضي وقت حلو مع أصحابك وأهلك.
         </p>
         <a class="text-link" href="#contact">تعرّف على تفاصيل التواصل ←</a>
       </div>
     </section>
 
+    <section id="cart" class="cart-section">
+      <h2>سلة الطلبات</h2>
+      <div id="cart-items"><p>السلة فارغة</p></div>
+      <h3>الإجمالي: <span id="cart-total">0</span> ج</h3>
+      <button id="clear-cart">إفراغ السلة</button>
+      <a id="send-order" href="#" target="_blank">أرسل الطلب على واتساب</a>
+    </section>
+
     <section class="contact-section" id="contact">
       <p class="eyebrow">COME SAY HELLO</p>
-      <h2>مستنيين زيارتك</h2>
-      <p>يمكن هنا إضافة العنوان المعتمد وساعات العمل ووسيلة التواصل الرسمية.</p>
+      <h2>منتظرين زيارتك</h2>
+      <p>يوميا من 10 ص حتي 12 م</p>.</p>
       <div class="contact-details">
-        <span>📍 أسيوط — يُراجع العنوان قبل النشر</span>
-        <span>☎️ يُضاف رقم التواصل بعد التأكد منه</span>
+        <span>📍 أسيوط </span>
+        <span>☎️ 201000000000</span>
+      </div>
+      <div class="map-box">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d37341.996134290275!2d31.143131887588595!3d27.177103863894402!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14450be607cb7bcd%3A0xba699162bfc01112!2sAsyut%2C%20Al%20Hamraa%20Ath%20Thaneyah%2C%20El%20Fateh%2C%20Assiut%20Governorate!5e1!3m2!1sen!2seg!4v1796176070201!5m2!1sen!2seg" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
       </div>
     </section>
   </main>
 
   <footer class="footer">
     <a class="logo" href="#home">BABA<span>.</span></a>
-    <p>نموذج تجريبي لتصميم موقع مطعم وكافيه</p>
+    <p> موقع مطعم وكافيه</p>
     <a href="#home">العودة للأعلى ↑</a>
   </footer>
-
+<a href="https://wa.me/201XXXXXXXXX?text=مرحبا" target="_blank" style="position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:14px 20px;border-radius:50px;text-decoration:none;font-weight:bold;box-shadow:0 4px 12px rgba(0,0,0,.3);z-index:9999;">واتساب</a>
 </body>
 </html>
